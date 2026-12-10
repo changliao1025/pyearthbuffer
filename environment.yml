@@ -7,7 +7,7 @@ dependencies:
   - gdal
   - numpy
   - scipy
-  - pyearth>=0.2.5
+  - pyearth>=0.2.7
   - pip
   - pip:
     - -e .

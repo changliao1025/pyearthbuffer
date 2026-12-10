@@ -1,5 +1,9 @@
 # PyEarthBuffer
 
+
+<img src="docs/source/_static/logo.png" alt="PyEarthBuffer Logo" width="220" align="right">
+
+
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24167618.svg)](https://doi.org/10.5281/zenodo.24167618)
 [![License](https://img.shields.io/badge/license-BSD%203--Clause-blue.svg)](https://opensource.org/licenses/BSD-3-Clause)
 
